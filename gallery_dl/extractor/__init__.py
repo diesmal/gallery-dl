@@ -201,6 +201,7 @@ modules = [
     "smugmug",
     "soundgasm",
     "speakerdeck",
+    "steam",
     "steamgriddb",
     "subscribestar",
     "sxypix",

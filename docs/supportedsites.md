@@ -1057,6 +1057,12 @@ Consider all listed sites to potentially be NSFW.
     <td>Presentations</td>
     <td></td>
 </tr>
+<tr id="steam" title="steam">
+    <td>Steam</td>
+    <td>https://store.steampowered.com/</td>
+    <td>Apps</td>
+    <td></td>
+</tr>
 <tr id="steamgriddb" title="steamgriddb">
     <td>SteamGridDB</td>
     <td>https://www.steamgriddb.com</td>
