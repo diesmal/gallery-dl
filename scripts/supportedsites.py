@@ -234,6 +234,7 @@ CATEGORY_MAP = {
     "yandere"        : "yande.re",
     "yiffverse"      : "Yiff verse",
     "yourlesbians"   : "YourLesbians",
+    "youtube"        : "YouTube",
 }
 
 SUBCATEGORY_MAP = {

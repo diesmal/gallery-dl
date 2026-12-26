@@ -23,7 +23,7 @@ class YoutubePostExtractor(Extractor):
     pattern = (BASE_PATTERN +
                r"/(?:post/|(?:channel/|c/|user/|@)[^/?#]+/(?:community|posts)"
                r"/?\?(?:[^#]*&)?lb=)(Ug[\w-]+)")
-    example = "https://www.youtube.com/post/POSTID"
+    example = "https://www.youtube.com/post/Ugkx12345"
 
     def _init(self):
         # without it, EU addresses get a consent page
