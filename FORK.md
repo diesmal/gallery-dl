@@ -10,6 +10,7 @@ Extra extractors:
 |---------|-----------------------------------|-------------------------------------------------------------|
 | Threads | `gallery_dl/extractor/threads.py` | posts (share links, `@user/post/CODE`, threads.net): text, images, videos — no login |
 | Steam   | `gallery_dl/extractor/steam.py`   | store pages: name, short description, trailers, screenshots, no login (trailers need yt-dlp) |
+| YouTube | `gallery_dl/extractor/youtube.py` | posts of a channel (`/post/ID`, `/@user/community?lb=ID`): text, full-size images, polls and quizzes — no login |
 
 Use the whole fork (`pip install git+https://github.com/diesmal/gallery-dl`) or just load single
 modules into a stock gallery-dl with `"extractor": {"module-sources": ["/path/to/dir-with-threads.py", null]}`.

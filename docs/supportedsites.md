@@ -1327,6 +1327,12 @@ Consider all listed sites to potentially be NSFW.
     <td>Albums</td>
     <td></td>
 </tr>
+<tr id="youtube" title="youtube">
+    <td>YouTube</td>
+    <td>https://www.youtube.com/</td>
+    <td>Posts</td>
+    <td></td>
+</tr>
 <tr id="zerochan" title="zerochan">
     <td>Zerochan</td>
     <td>https://www.zerochan.net/</td>
