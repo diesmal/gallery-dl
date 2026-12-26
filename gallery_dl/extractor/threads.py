@@ -7,7 +7,7 @@
 """Extractors for https://www.threads.com/"""
 
 from gallery_dl.extractor.common import Extractor, Message
-from gallery_dl import text
+from gallery_dl import text, exception
 import re
 
 BASE_PATTERN = r"(?:https?://)?(?:www\.)?threads\.(?:com|net)"
@@ -49,6 +49,8 @@ class ThreadsPostExtractor(Extractor):
         else:
             url = "{}/t/{}/embed".format(self.root, self.code)
         page = self.request(url).text
+        if 'class="EmbedError"' in page:
+            raise exception.NotFoundError("post")
 
         body = text.extr(page, 'class="BodyTextContainer"><span>', "</span>")
         content = text.unescape(re.sub(r"<[^>]+>", "", body)).strip()

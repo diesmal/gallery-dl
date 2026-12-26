@@ -52,4 +52,12 @@ __tests__ = (
     "#count"   : 4,
 },
 
+{
+    "#url"      : "https://www.threads.com/@mosseri/post/AAAAAAAAAAA",
+    "#comment"  : "deleted or never existed",
+    "#category" : ("", "threads", "post"),
+    "#class"    : threads.ThreadsPostExtractor,
+    "#exception": "NotFoundError",
+},
+
 )
